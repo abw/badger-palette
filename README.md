@@ -35,6 +35,14 @@ part of `@abw/badger-css`.
 
 ## Palette file
 
+You can generate palette data files with
+[Badger Color](https://badgerpower.com/badger-color/), a website for designing
+colour palettes. Use its download button to save your palette as a JSON file.
+The source code is at
+[github.com/abw/badger-color](https://github.com/abw/badger-color).
+
+A palette file looks like this:
+
 ```json
 {
   "name": "My palette",
