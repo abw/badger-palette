@@ -1,0 +1,27 @@
+# Export badger-css-palette.json to SCSS files.  Run from the project root:
+#   badger-palette -c examples/export-palette-scss.yaml -v
+
+# Path to palette data file
+palette:    examples/badger-css-palette.json
+# Path to output directory
+output:     examples/output
+# Default brand color
+brandColor: blue
+
+# The remaining options are all optional.
+#
+# semanticColors replaces the defaults (extraSemanticColors adds to them):
+#
+# semanticColors:
+#   info:    blue
+#   success: green
+#   warning: orange
+#   error:   red
+#
+# selectors replaces the default CSS selectors for the semantic colors
+# (extraSelectors adds to them):
+#
+# extraSemanticColors:
+#   happy: yellow
+# extraSelectors:
+#   happy: .happy
